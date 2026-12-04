@@ -1,1 +1,1 @@
-# hello-world-
+# hello-world-My name is Rima, and I’m a finance professional by background. I have many hobbies, and one of them is graphic design, which I’m currently exploring as a beginner. I’m also starting my journey into programming. Wishing myself lots of success, motivation, and exciting discoveries along the way! ✨
